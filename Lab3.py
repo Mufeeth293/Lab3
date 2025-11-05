@@ -35,6 +35,9 @@ def bubble_sort(arr, sorting_order):
                     arr_result = []
     else:
         arr_result = -1
+    #if n == 0:
+       # arr_result = 0
+        
 
     return arr_result
 
